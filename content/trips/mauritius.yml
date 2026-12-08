@@ -18,6 +18,17 @@ departures:
   - start: 2027-06-23
     end: 2027-06-29
     spots_left: 7
+intro: >-
+  This colourful gem of an island has it all: waterfalls, jungle treks, whale
+  swimming, nature, &amp; really great food. Our adventure takes us from the
+  highest point of the scraggly volcanic ridges to the underwater sanctuary that
+  is home to many fish and whale species in the Indian Ocean. 
+
+
+  Mauritius is a place where cultures collide. Due to its diverse arrival of
+  human populations from Asia, Africa, and Europe, Mauritius is Africa's only
+  majority-Hindu country. The food, the music, the languages spoken: everything
+  is a beautiful mix.
 gallery:
   - image: /assets/img/maur5.jpg
 itinerary:
@@ -51,11 +62,43 @@ itinerary:
       Waterfall adventure. Bring your swimmers, hiking shoes, and excitement
       along for the ride. We have a few shorter hikes to take us to the best
       swimming spots Mauritius has to offer.
-  - title: Waterfall adventure.
+  - title: Le Morne Brabant
+    text: |-
+
+      Le Morne Brabant
+  - title: >-
+      Waterfall adventure. Bring your swimmers, hiking shoes, and excitement
+      along for the ride. We have a few shorter hikes to take us to the best
+      swimming spots Mauritius has to offer. 
     text: >-
       Waterfall adventure. Bring your swimmers, hiking shoes, and excitement
       along for the ride. We have a few shorter hikes to take us to the best
       swimming spots Mauritius has to offer.
-included: []
-not_included: []
+  - title: "Departure Day "
+    text: >-
+      Some of you may be staying on a few days to enjoy a relaxing extension. We
+      can help curate this for you.
+
+
+      Others may be gearing up to fly to Madagascar to start another adventure:
+      visiting lemurs and baobabs.
+included:
+  - Tour leader with you for the whole trip
+  - Airport pick-up to the group hotel
+  - Local tour, national park & climbing guides
+  - Trip photographer
+  - Eco lodges & hotels, local-owned and locally run
+  - "All activities: canoeing, camping, hiking and the rest"
+  - Drivers, transport & fuel
+  - National park permits & entrance fees
+  - Internal flights
+  - All breakfasts & most dinners
+  - Tips & gratuities
+  - Packing list & support
+not_included:
+  - International flights
+  - Travel insurance (required)
+  - Lunches
+  - Your visa (online, or on arrival in the capital)
+  - Optional single room supplement
 parts: []
