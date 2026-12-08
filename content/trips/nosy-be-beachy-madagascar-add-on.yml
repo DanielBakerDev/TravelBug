@@ -2,6 +2,7 @@ name: Nosy Be Beachy Madagascar Add-on
 kind: dates
 order: 4
 country: Madagascar
+card_label: Beachy Madagascar
 title: Unwind in the tropical beachy north island of Madagascar
 card_title: Beachy Madagascar Add-on
 blurb: >-
@@ -25,11 +26,14 @@ hero_image: /assets/img/nosy9.jpg
 logo_badge: /assets/img/nosy11.jpg
 logo_badge_alt: group having fun on a boat
 departures:
-  - spots_left: 7
+  - start: ""
+    end: ""
+    spots_left: 7
 intro: "Dates: can be flexible, pre or post any of Madagascar group trips."
 gallery:
   - image: /assets/img/nosy7.jpg
     alt: friends at a nice beach during sunset
+itinerary: []
 included:
   - Airport pick-up to the group hotel
   - Eco lodges & hotels, local-owned and locally run
@@ -44,3 +48,4 @@ not_included:
   - some lunches
   - Optional single room supplement
 short_name: Beachy Madagascar Add-on
+parts: []
