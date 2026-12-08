@@ -3,7 +3,8 @@ kind: dates
 order: 5
 country: Mauritius
 card_label: Mauritius
-title: "Waterfalls, Whale Swimming, & the Rhythmic Beat of Mauritius "
+title: "Waterfalls, Wildlife Snorkelling, & the Rhythmic Beat of Mauritius "
+title_highlight: Mauritius
 level: "Adventurous "
 length: 7 days
 route: Grand Baie & island circuit
@@ -20,10 +21,12 @@ departures:
     end: 2027-06-29
     spots_left: 7
 intro: >-
-  This colourful gem of an island has it all: waterfalls, jungle treks, whale
-  swimming, nature, &amp; really great food. Our adventure takes us from the
-  highest point of the scraggly volcanic ridges to the underwater sanctuary that
-  is home to many fish and whale species in the Indian Ocean. 
+  Mauritius is a tropical gem of an island, offering waterfalls, jungle treks,
+  whale spotting, nature, &amp; really great food. Our adventure takes us from
+  the highest point of the scraggly volcanic ridges to the underwater sanctuary
+  that is home to many fish and aquatic species in the Indian Ocean. You will
+  enjoy white sand beaches, clear turquoise water, water sports for all
+  abilities &amp; adventure in the lush jungles.
 
 
   Mauritius is a place where cultures collide. Due to its diverse arrival of
@@ -31,50 +34,45 @@ intro: >-
   majority-Hindu country. The food, the music, the languages spoken: everything
   is a beautiful mix.
 gallery:
-  - image: /assets/img/maur5.jpg
+  - image: /assets/img/maur6.jpg
+  - image: /assets/img/maur7.jpg
 itinerary:
-  - title: >-
-      Welcome to the gorgeous island of Mauritius. Arrival day includes a
-      welcome drink & group dinner with your new travel crew. 
+  - title: Grand Baie
     text: >-
-      Welcome to the gorgeous island of Mauritius. Arrival day includes a
-      welcome drink &amp; group dinner with your new travel crew.
-  - title: >-
-      The group will have a sunrise wake-up and boat excursion to reach
-      Mauritius' most beloved mammals: the sperm whale. Enjoy a snorkel with a
-      professional instructor who will safely and ethically allow you to swim
-      alongside the whales.
+      Welcome to the gorgeous island of Mauritius. Arrival day includes transfer
+      from the airport to the group hotel, a welcome drink, &amp; group dinner
+      with your new travel crew.
+  - title: Marine Snorkelling
     text: >-
       The group will have a sunrise wake-up and boat excursion to reach
       Mauritius' most beloved mammals: the sperm whale. Enjoy a snorkel with a
       professional instructor who will safely and ethically allow you to swim
-      alongside the whales.
-  - title: >-
-      The group ties up their hiking shoes for an adventurous and dynamic hike
-      to view some of the best vistas on the island. This is an all day hike. 
+      near the whales. There will be a chance to spot a number of other fish,
+      and if we are lucky: dolphins.
+  - title: " Black River Gorges National Park"
     text: >-
       The group ties up their hiking shoes for an adventurous and dynamic hike
-      to view some of the best vistas on the island. This is an all day hike.
-  - title: >-
-      Waterfall adventure. Bring your swimmers, hiking shoes, and excitement
-      along for the ride. We have a few shorter hikes to take us to the best
-      swimming spots Mauritius has to offer. 
+      to view some of the best vistas on the island. This is an all day hike,
+      aiming to reach the highest peak on the island. Look out for native birds,
+      lush jungle, and a fixed ropes section to complete our adventure.
+  - title: Seven Cascades & Tamarin Falls
     text: >-
-      Waterfall adventure. Bring your swimmers, hiking shoes, and excitement
-      along for the ride. We have a few shorter hikes to take us to the best
-      swimming spots Mauritius has to offer.
+      Waterfall adventure. Bring your bathing suits, hiking shoes, and
+      excitement along for the ride. We have a few shorter hikes to take us to
+      the best swimming spots Mauritius has to offer.
   - title: Le Morne Brabant
-    text: |-
-
-      Le Morne Brabant
-  - title: >-
-      Waterfall adventure. Bring your swimmers, hiking shoes, and excitement
-      along for the ride. We have a few shorter hikes to take us to the best
-      swimming spots Mauritius has to offer. 
     text: >-
-      Waterfall adventure. Bring your swimmers, hiking shoes, and excitement
-      along for the ride. We have a few shorter hikes to take us to the best
-      swimming spots Mauritius has to offer.
+      One of the most picturesque views on the entire island. We start our early
+      morning hike before the heat of the day, then head back down to Mauritius'
+      well known resort area. After lunch, the group will have a chance to view
+      the optical illusion of an "underwater waterfall" from the air. There will
+      be leisurely time later this evening to swim the reefs (looking for sea
+      turtles), and enjoy some paddle boarding or snorkelling.
+  - title: "Charamel Seven Coloured Earths Hike "
+    text: >-
+      Heading to the southwestern part of Mauritius, we take on the Seven
+      Coloured Earths hikes to enjoy waterfalls, lush greenery, and a diverse
+      terrain unseen anywhere else on the island.
   - title: "Departure Day "
     text: >-
       Some of you may be staying on a few days to enjoy a relaxing extension. We
