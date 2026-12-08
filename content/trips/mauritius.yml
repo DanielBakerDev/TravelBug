@@ -12,9 +12,50 @@ deposit: €500
 group_size: "15"
 card_image: /assets/img/maur1.jpg
 card_image_alt: sunrise on the ocean in Mauritius
-departures: []
-gallery: []
-itinerary: []
+hero_image: /assets/img/maur2.jpg
+logo_badge: /assets/img/maur4.jpg
+departures:
+  - start: 2027-06-23
+    end: 2027-06-29
+    spots_left: 7
+gallery:
+  - image: /assets/img/maur5.jpg
+itinerary:
+  - title: >-
+      Welcome to the gorgeous island of Mauritius. Arrival day includes a
+      welcome drink & group dinner with your new travel crew. 
+    text: >-
+      Welcome to the gorgeous island of Mauritius. Arrival day includes a
+      welcome drink &amp; group dinner with your new travel crew.
+  - title: >-
+      The group will have a sunrise wake-up and boat excursion to reach
+      Mauritius' most beloved mammals: the sperm whale. Enjoy a snorkel with a
+      professional instructor who will safely and ethically allow you to swim
+      alongside the whales.
+    text: >-
+      The group will have a sunrise wake-up and boat excursion to reach
+      Mauritius' most beloved mammals: the sperm whale. Enjoy a snorkel with a
+      professional instructor who will safely and ethically allow you to swim
+      alongside the whales.
+  - title: >-
+      The group ties up their hiking shoes for an adventurous and dynamic hike
+      to view some of the best vistas on the island. This is an all day hike. 
+    text: >-
+      The group ties up their hiking shoes for an adventurous and dynamic hike
+      to view some of the best vistas on the island. This is an all day hike.
+  - title: >-
+      Waterfall adventure. Bring your swimmers, hiking shoes, and excitement
+      along for the ride. We have a few shorter hikes to take us to the best
+      swimming spots Mauritius has to offer. 
+    text: >-
+      Waterfall adventure. Bring your swimmers, hiking shoes, and excitement
+      along for the ride. We have a few shorter hikes to take us to the best
+      swimming spots Mauritius has to offer.
+  - title: Waterfall adventure.
+    text: >-
+      Waterfall adventure. Bring your swimmers, hiking shoes, and excitement
+      along for the ride. We have a few shorter hikes to take us to the best
+      swimming spots Mauritius has to offer.
 included: []
 not_included: []
 parts: []
