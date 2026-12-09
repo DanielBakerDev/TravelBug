@@ -32,7 +32,34 @@ intro: "Dates: can be flexible, pre or post any of Madagascar group trips."
 gallery:
   - image: /assets/img/nosy7.jpg
     alt: friends at a nice beach during sunset
-itinerary: []
+  - image: /assets/img/nosy10.jpg
+    alt: friends at a beach
+itinerary:
+  - title: "Arrival Day "
+  - title: Snorkel with Sea Turtles Nosy Sakatia
+    text: >-
+      Today's excursion takes us on a boat trip in the early morning to a
+      beautiful island just off the northwest coast of Nosy Be. Nosy Sakatia
+      offers white sand beaches, crystal clear turquoise waters, and sea
+      turtles! Get your snorkel gear on, enjoy a swim with Madagascar's best sea
+      creatures, then enjoy a feast on the beach.
+  - title: Nosy Iranja- Madagascar's most pristine beach
+    text: >-
+      This one is for the magazines, rated best beach in Madagascar and arguably
+      in the Indian Ocean area. Nosy Iranja is 1.5 hours by boat to a remote
+      island off Nosy Be. We enjoy a swim, a search for turtle nesting areas,
+      then assist any of the new hatch turtle babies reach the shores. There is
+      a chance for snorkelling, beach volleyball, drinks, and a feast
+      oceanside. 
+
+
+      Tonight we will tuk tuk to a local beach bar and boogie with the locals
+      after some island rum.
+  - title: "Departure Day "
+    text: >-
+      Departure day either ends your vacation in Nosy Be, or sets you up to be
+      relaxed and ready to head to Tana (the capital) to meet your new adventure
+      group.
 included:
   - Airport pick-up to the group hotel
   - Eco lodges & hotels, local-owned and locally run
