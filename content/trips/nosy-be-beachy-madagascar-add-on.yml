@@ -20,7 +20,6 @@ price_eur: 600
 price_gbp: 800
 deposit: "350"
 group_size: "15"
-card_image: /assets/img/nosy1.jpg
 card_image_alt: sunset
 hero_image: /assets/img/nosy9.jpg
 logo_badge: /assets/img/nosy11.jpg
