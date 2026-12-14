@@ -1,16 +1,17 @@
 seo:
   title: "Travel Bug Tours — Small-group, big adventures, & far-off destinations. "
-  description: Small-group adventure tours to Madagascar, Antarctica, Uganda,
-    Rwanda, Burundi, & more. Max 15 people, everything organized, guide and
-    like-minded travellers bring the fun.
+  description: >-
+    Small-group adventure tours to Madagascar, Antarctica, Uganda, Rwanda,
+    Burundi, & more. Max 15 people, everything organized, guide and like-minded
+    travellers bring the fun.
   share_description: "Big trips, small groups. Max 15 people, one guide, everything organized. "
 hero:
   eyebrow: Small-group adventures
   title: Big trips,
   title_highlight: Wild destinations.
   text: >-
-    We are on a mission to connect fun, like-minded 25-45 year-old-somethings
-    who are seeking adventures in the world’s most out-of-reach places. 
+    We are an exclusive travel community, seeking out fun 25+ year old's who
+    would like to adventure in the world’s most out-of-reach places. 
 
 
     Have a bit of time, but no mates to travel with? Done with hostels, but not
@@ -31,37 +32,41 @@ video:
 how:
   eyebrow: How it works
   heading: Four steps and you're on the plane
-  text: Some of our adventures take us off the tourist track and into the complete
+  text: >-
+    Some of our adventures take us off the tourist track and into the complete
     unknown. We set up a video call to give you more fine details about the
     program, and make sure you are a match for the group you will be paired
     with. Interested? [Fill in this form](contact.html) to set up your call.
   steps:
     - title: Choose your adventure.
-      text: Read the day-by-day and see if the tour suits you, then [fill in this
+      text: >-
+        Read the day-by-day and see if the tour suits you, then [fill in this
         form](contact.html) to nab your video call with a team member.
     - title: Keep your spot!
-      text: A 500 euro deposit reserves your spot. The full balance is due three
+      text: >-
+        A 500 euro deposit reserves your spot. The full balance is due three
         months before our tour begins.
     - title: I do the boring stuff.
-      text: I book accommodation, internal transport, park permits, local flights &
+      text: >-
+        I book accommodation, internal transport, park permits, local flights &
         restaurants. I hire tour guides, drivers, local park guides, a
         photographer, and climbing guides to ensure you have a great adventure.
     - title: We adventure!
-      text: A small yet mighty group, one guide, and a group chat that stays
+      text: >-
+        A small yet mighty group, one guide, and a group chat that stays
         annoyingly active long after everyone's home. Lifelong memories, and a
         whole load of photos and videos to look back at when you're home.
 numbers:
   eyebrow: So far
   heading: A small operation, with a big purpose.
   text: >-
-    We love a small group! We want you to walk away with a new group of
-    adventure buddies. It is also important to us that we support small
-    communities along the way, hence hiring a number of locals & using
-    locally-owned businesses to better your experience abroad. 
+    Have a bit of time, but no mates to travel with? Done with hostels, but not
+    done exploring? Let’s rally together!
 
 
-    Together we are making responsible choices that respect local cultures &
-    environmental protection, directly benefiting host communities.
+    You should feel good about your tourism dollars being spent fairly. By
+    partnering with locals, our shared business is creating a strong network of
+    long-term jobs, sustaining & nurturing entire villages.
   stats:
     - number: "19"
       label: trips run
@@ -79,7 +84,7 @@ about:
   text: >-
     On a major cross-continent trip 10 years ago, I met my travel soulmates.
     Each year since the Mongol Rally in 2016, I have been organizing super
-    adventurous trips for our friends & friends of friends. With our group
+    adventurous trips for our friends &amp; friends of friends. With our group
     forever expanding, and more bucket list destinations to tick off, we decided
     to put together a lil company and invite others along to have the time of
     their lives.
@@ -87,32 +92,44 @@ about:
 
     We run 4–6 departures a year, led by a fantastic tour leader that organizes
     everything for you. Without worries, you get to sit back, relax, get
-    involved in all group activities, & enjoy all the sights. Each day is an
+    involved in all group activities, &amp; enjoy all the sights. Each day is an
     adventure with like-minded explorers who are keen for daily adventure.
 
 
     Our group members are mostly well-travelled, but do not have the time to
-    worry about logistics.
+    worry about logistics. We want you to walk away with a new group of
+    adventure buddies. It is also important to us that we support small
+    communities along the way, hence hiring a number of locals &amp; using
+    locally-owned businesses to better your experience abroad. 
+
+
+    Together we are making responsible choices that respect local cultures &amp;
+    environmental protection, directly benefiting host communities.
 reviews:
   eyebrow: Kind words
   heading: "Past Adventurers "
   quotes:
-    - quote: I booked on my own and spent the first evening quietly panicking about
+    - quote: >-
+        I booked on my own and spent the first evening quietly panicking about
         it. By day three I forgot what I was ever worried about. Loved the group
         dynamic, we still talk every day.
       by: Rachel B. — Patagonia, 2025
-    - quote: The tour director really made this trip. We agree that this was by far,
+    - quote: >-
+        The tour director really made this trip. We agree that this was by far,
         the best week of our year.
       by: Marcus & Jo — Egypt, 2026
-    - quote: Fourteen strangers on day one. There's still a group chat and someone's
+    - quote: >-
+        Fourteen strangers on day one. There's still a group chat and someone's
         organising a reunion. Can't wait for another trip!
       by: Priya R. — Madagascar, 2025
-    - quote: "Looking forward to the next group trip. It is nice to continually travel
+    - quote: >-
+        Looking forward to the next group trip. It is nice to continually travel
         with the same people, but none of us are organized enough to get
-        anywhere on our own. "
+        anywhere on our own. 
       by: Daniel B. - Egypt, Patagonia, Madagascar 2026
 newsletter:
   eyebrow: First refusal
   heading: Trips go to the list first
-  text: New departures go out by email a fortnight before they're announced here.
+  text: >-
+    New departures go out by email a fortnight before they're announced here.
     That's usually when the good spots go.
