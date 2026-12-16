@@ -26,10 +26,13 @@ journeys:
       - image: /assets/img/antarctica-1.jpg
       - image: /assets/img/antarctica-4.jpg
   - name: Patagonia, Chile
-    photo: /assets/img/pat5.jpg
+    photo: /assets/img/pat2.jpg
     photo_alt: The group posing in front of a glacier and snowfield in Chilean Patagonia
     album:
       - image: /assets/img/pat1.jpg
+      - image: /assets/img/pat5-1.jpg
+      - image: /assets/img/pat8.jpg
+      - image: /assets/img/pat7.jpg
   - name: Egypt
     photo: /assets/img/past-egypt.jpg
     photo_alt: A traveller on a quad bike in the desert with the pyramids of Giza behind
