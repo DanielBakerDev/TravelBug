@@ -393,7 +393,7 @@ It's built to not cost anyone much:
   `hero-1-climb.mp4`, cropped identically**, so the fade in is invisible. If
   the first clip ever changes, regenerate the poster from the new one.
 - Clips load one at a time, so someone who scrolls straight past fetches about
-  5MB rather than all 12MB.
+  5MB rather than all 18MB.
 - **Phones get the first clip on a loop**, not the montage — no point spending
   someone's mobile data on the full set. That is a second reason the sharpest
   clip is first.
@@ -429,16 +429,14 @@ went through the same three steps. Worth repeating for the next.
   dwell, so it doesn't loop back to its opening mid-display. When the new rate
   divides evenly into the source's 60fps — 30 at 0.5×, 24 at 0.4× — every frame is
   kept once and it is genuine slow motion.
-- **Re-encode to H.264** with the audio stripped: 1920×1080 when the source is
-  4K (clips 1 and 4, `-crf 24 -maxrate 4500k`), 960×540 for the small WhatsApp
-  copies. At 960×540 that takes a 30MB
-  camera file down to about 2MB.
+- **Re-encode to 1920×1080 H.264** with the audio stripped (`-crf 24
+  -maxrate 4500k`). That takes a 30MB camera file down to about 5MB.
 
-**The two WhatsApp clips are soft, and cropping can't fix it.** WhatsApp had
-already shrunk them to 478 pixels wide before they reached us, so the 16:9 band
-is 478×268 and the site upscales it 2×. Behind the dark scrim it passes as
-depth of field, but the original files off Amanda's phone would be noticeably
-sharper. Re-run the same crop on those if she can send them.
+**The two WhatsApp clips are AI-upscaled.** WhatsApp had already shrunk them
+to 478 pixels wide before they reached us, so clips 2 and 3 were enlarged 4×
+with Real-ESRGAN (`RealESRGAN_x4plus`) to 1920×1080. That sharpens edges but
+cannot bring back lost detail; the original files off Amanda's phone would
+still be noticeably better. Re-run the same crop on those if she can send them.
 
 `ffmpeg` is not installed on this machine; `pip install imageio-ffmpeg` brings
 a bundled binary. The exact crop, trim and speed for each clip is in the commit

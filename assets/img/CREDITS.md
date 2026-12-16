@@ -98,11 +98,11 @@ said where any of it was shot, so none of the clips carries a location caption.
 | File | Size | Supplied as |
 |---|---|---|
 | `assets/video/hero-1-climb.mp4` | 1920×1080 | `20260804_154202_161.mp4` (Insta360) |
-| `assets/video/hero-2-traverse.mp4` | 960×540 | `WhatsApp Video 2026-09-07 at 10.30.02 AM.mp4` |
-| `assets/video/hero-3-summit.mp4` | 960×540 | `WhatsApp Video 2026-09-07 at 10.30.01 AM.mp4` |
+| `assets/video/hero-2-traverse.mp4` | 1920×1080, AI-upscaled | `WhatsApp Video 2026-09-07 at 10.30.02 AM.mp4` |
+| `assets/video/hero-3-summit.mp4` | 1920×1080, AI-upscaled | `WhatsApp Video 2026-09-07 at 10.30.01 AM.mp4` |
 | `assets/video/hero-4-lookout.mp4` | 1920×1080 | `20260827_142627_320.mp4` (Insta360) |
 | `assets/img/hero-poster.jpg` | 1600×900 | First frame of `20260804_154202_161.mp4` |
 
-Total: 4 clips, 12 MB, plus a 198KB poster. The Pexels clips and the
+Total: 4 clips, 18 MB, plus a 198KB poster. The Pexels clips and the
 `hero-group.jpg` poster that used to be here were removed rather than kept
 unused; they are in the git history if ever wanted.
