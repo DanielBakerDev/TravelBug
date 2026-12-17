@@ -45,10 +45,16 @@ journeys:
       - image: /assets/img/gh011900-moment1.jpg
       - image: /assets/img/eg1.png
       - image: /assets/img/eg9.jpg
+      - image: /assets/img/eg13.jpg
+      - image: /assets/img/eg15.jpg
+      - image: /assets/img/eg12.jpg
   - name: Uganda
-    photo: /assets/img/past-uganda.jpg
+    photo: /assets/img/ugahugo2.jpg
     photo_alt: The group larking about under a painted sign marking the equator in Uganda
-    album: []
+    album:
+      - image: /assets/img/uga10.jpg
+      - image: /assets/img/ugahugo5.jpg
+      - image: /assets/img/ugahugo8.jpg
   - name: Rwanda
     photo: /assets/img/past-rwanda.jpg
     photo_alt: Two travellers walking above a green crater lake in the Rwandan hills
