@@ -33,10 +33,18 @@ journeys:
       - image: /assets/img/pat5-1.jpg
       - image: /assets/img/pat8.jpg
       - image: /assets/img/pat7.jpg
+        alt: "group of men by bright blue glacial lake "
   - name: Egypt
     photo: /assets/img/past-egypt.jpg
     photo_alt: A traveller on a quad bike in the desert with the pyramids of Giza behind
-    album: []
+    album:
+      - image: /assets/img/eg16.jpg
+        alt: group of people jumping with nice view behind
+      - image: /assets/img/eg.jpg
+        alt: Egyptian pillars with hieroglyphics
+      - image: /assets/img/gh011900-moment1.jpg
+      - image: /assets/img/eg1.png
+      - image: /assets/img/eg9.jpg
   - name: Uganda
     photo: /assets/img/past-uganda.jpg
     photo_alt: The group larking about under a painted sign marking the equator in Uganda
