@@ -105,11 +105,24 @@ journeys:
   - name: Slovenia
     photo: /assets/img/past-slovenia.jpg
     photo_alt: Three travellers on a viewpoint above the rooftops of a Slovenian city
-    album: []
+    album:
+      - image: /assets/img/slov1.jpg
+      - image: /assets/img/slov13.jpg
+      - image: /assets/img/slov11.jpg
+      - image: /assets/img/slov8.jpg
+      - image: /assets/img/slo5.jpg
+      - image: /assets/img/slov4.jpg
+      - image: /assets/img/slov10.jpg
   - name: Montenegro
     photo: /assets/img/past-montenegro.jpg
     photo_alt: The group messing about on the waterfront at Perast, Montenegro
-    album: []
+    album:
+      - image: /assets/img/mont2.jpg
+      - image: /assets/img/mont13.jpg
+      - image: /assets/img/mont8.jpg
+      - image: /assets/img/mont3.jpg
+      - image: /assets/img/mont4.jpg
+      - image: /assets/img/a7.jpeg
   - name: Bosnia
     photo: /assets/img/past-bosnia.jpg
     photo_alt: Two travellers in front of the old bridge at Mostar, Bosnia
