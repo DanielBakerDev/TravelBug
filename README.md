@@ -433,10 +433,12 @@ went through the same three steps. Worth repeating for the next.
   -maxrate 4500k`). That takes a 30MB camera file down to about 5MB.
 
 **The two WhatsApp clips are AI-upscaled.** WhatsApp had already shrunk them
-to 478 pixels wide before they reached us, so clips 2 and 3 were enlarged 4×
-with Real-ESRGAN (`RealESRGAN_x4plus`) to 1920×1080. That sharpens edges but
-cannot bring back lost detail; the original files off Amanda's phone would
-still be noticeably better. Re-run the same crop on those if she can send them.
+to 478 pixels wide before they reached us, so clips 2 and 3 were enlarged to
+1920×1080 with SeedVR2 (7B fp8, 21-frame batches, 4 overlap, 512px VAE tiles;
+larger tiles overflow a 12GB card and run about 8× slower). It leaves a pale
+strip on the right edge, so the result is cropped about 3%. The added detail,
+**faces included, is the model's guess**; the original files off Amanda's phone
+would still be better. Re-run the same crop on those if she can send them.
 
 `ffmpeg` is not installed on this machine; `pip install imageio-ffmpeg` brings
 a bundled binary. The exact crop, trim and speed for each clip is in the commit
