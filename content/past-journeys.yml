@@ -124,25 +124,49 @@ journeys:
       - image: /assets/img/mont4.jpg
       - image: /assets/img/a7.jpeg
   - name: Bosnia
-    photo: /assets/img/past-bosnia.jpg
+    photo: /assets/img/bos2.jpg
     photo_alt: Two travellers in front of the old bridge at Mostar, Bosnia
-    album: []
+    album:
+      - image: /assets/img/bos2.jpg
+      - image: /assets/img/bos1.jpg
+      - image: /assets/img/bos4.jpg
+      - image: /assets/img/gopr3884.jpg
   - name: London & the UK
     photo: /assets/img/past-uk.jpg
     photo_alt: A large group photo in front of Buckingham Palace in London
-    album: []
+    album:
+      - image: /assets/img/gopr3605.jpg
+      - image: /assets/img/gopr3589.jpg
+      - image: /assets/img/lon11.jpg
+      - image: /assets/img/lon3.jpg
+      - image: /assets/img/lon6.jpg
+      - image: /assets/img/lon12.jpg
+      - image: /assets/img/lon13.jpg
+      - image: /assets/img/lon7.jpg
+      - image: /assets/img/lon4.jpg
   - name: Greece
     photo: /assets/img/past-greece.jpg
     photo_alt: Five travellers dressed up on a Greek beach at dusk
-    album: []
+    album:
+      - image: /assets/img/greece1.jpg
+      - image: /assets/img/g0014793.jpg
+      - image: /assets/img/gopr4788.jpg
+      - image: /assets/img/greece3.jpg
+      - image: /assets/img/gopr4109.jpg
   - name: Italy
     photo: /assets/img/past-italy.jpg
     photo_alt: Four travellers taking a photo together at the Trevi Fountain in Rome
-    album: []
+    album:
+      - image: /assets/img/italy11.jpg
+      - image: /assets/img/italy8.jpg
+      - image: /assets/img/ita1.jpg
+      - image: /assets/img/italy7.jpg
   - name: China
     photo: /assets/img/past-china.jpg
     photo_alt: The group on a section of the Great Wall of China winding over the hills
-    album: []
+    album:
+      - image: /assets/img/group-trip-11.jpg
+      - image: /assets/img/group-trip-6.jpg
   - name: Summer Olympics, Paris
     photo: /assets/img/past-olympics.jpg
     photo_alt: The group in a stadium crowd with the Eiffel Tower behind at sunset
@@ -156,7 +180,11 @@ journeys:
     photo_alt: >-
       The group in traditional white hats in front of tiled architecture in
       Uzbekistan
-    album: []
+    album:
+      - image: /assets/img/uz6.jpg
+      - image: /assets/img/gopr5734.jpg
+      - image: /assets/img/uz1.jpg
+      - image: /assets/img/uz3.jpg
   - name: Oktoberfest, Munich
     photo: /assets/img/past-oktoberfest.jpg
     photo_alt: Travellers in dirndl and lederhosen raising beer steins at Oktoberfest
