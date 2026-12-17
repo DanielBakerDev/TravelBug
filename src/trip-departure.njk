@@ -1,5 +1,6 @@
 ---
-# One page per departure of every "dates" trip in content/trips/.
+# One page per departure of every "dates" trip in content/trips/, or a single
+# page if the trip has no dates yet (dep.undated).
 pagination:
   data: departurePages
   size: 1
@@ -12,8 +13,8 @@ nav: trips
 {% set trip = entry.trip %}
 {% set dep = entry.dep %}
 {% set family = trip.family %}
-{% set pageTitle = trip.name + ', ' + dep.long + ' — Travel Bug Tours' %}
-{% set pageDescription = (trip.description or trip.blurb) | tokens(dep.tokens) %}
+{% set pageTitle = trip.name + ('' if dep.undated else ', ' + dep.long) + ' — Travel Bug Tours' %}
+{% set pageDescription = (trip.description or trip.blurb or trip.title) | tokens(dep.tokens) %}
 
 {% block main %}
 <section class="hero trip-hero{% if trip.logo_badge | img %} has-badge{% endif %}">
@@ -46,10 +47,17 @@ nav: trips
       {{ ui.partSwitch(trip.country, dep.partSwitch) }}
       {%- endif %}
 
+      {%- if trip.intro %}
       <div class="reveal trip-intro">
         <h2>The idea</h2>
         {{ trip.intro | md | safe }}
       </div>
+      {%- elif not (trip.itinerary and trip.itinerary.length) %}
+      <div class="reveal trip-intro">
+        <h2>Details to come</h2>
+        <p>We’re still putting the full plan for this trip together. Send us a message and we’ll let you know when it’s ready.</p>
+      </div>
+      {%- endif %}
 
 
       {{ ui.gallery(trip.gallery) }}
@@ -67,7 +75,7 @@ nav: trips
       </ol>
       {%- endif %}
 
-      {% include "included.njk" %}
+      {% if (trip.included and trip.included.length) or (trip.not_included and trip.not_included.length) %}{% include "included.njk" %}{% endif %}
     </div>
 
     <aside class="trip-aside reveal">
@@ -84,7 +92,7 @@ nav: trips
         <li><span class="k">Deposit</span><span class="v">{{ trip.deposit }}</span></li>
         {%- endif %}
       </ul>
-      <a class="btn btn-primary btn-block" href="contact.html?trip={{ dep.enquiry | urlencode }}">{{ 'Join the waiting list' if dep.full else (trip.button_label or 'Request a spot') }}</a>
+      <a class="btn btn-primary btn-block" href="contact.html?trip={{ dep.enquiry | urlencode }}">{{ 'Join the waiting list' if dep.full else (trip.button_label or ('Ask about this trip' if dep.undated else 'Request a spot')) }}</a>
       <p class="trip-aside-note">{{ trip.aside_note | lines | safe }}</p>
       {%- if trip.departures.length > 1 %}
 
@@ -123,9 +131,9 @@ nav: trips
   { href: family.url, label: 'See the ' + family.short_name },
   { href: 'trips.html', label: 'All dates' }) }}
 {% else %}
-{{ ui.closing(trip.closing_heading or 'Not quite the right dates?',
+{{ ui.closing(trip.closing_heading or ('Want to know more?' if dep.undated else 'Not quite the right dates?'),
   (trip.closing_text or 'Have a look at what else is open, or just send us a message and ask.') | tokens(dep.tokens) | mdInline,
-  { href: 'trips.html', label: 'See all the dates' },
+  { href: 'trips.html', label: 'See all the trips' if dep.undated else 'See all the dates' },
   { href: 'contact.html', label: 'Ask us something' }) }}
 {% endif %}
 {% endblock %}

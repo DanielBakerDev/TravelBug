@@ -103,8 +103,13 @@
               <li>Dates to be confirmed</li>
               <li>{{ trip.length or 'Length to be confirmed' }}</li>
               {%- else %}
+              {%- if trip.undated %}
+              <li>{{ trip.departures[0].long }}</li>
+              {%- endif %}
               <li>{{ trip.length }}</li>
+              {%- if trip.route %}
               <li>{{ trip.route }}</li>
+              {%- endif %}
               {%- endif %}
             </ul>
             <div class="trip-card-foot">

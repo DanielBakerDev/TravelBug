@@ -251,6 +251,10 @@ content:
           - name: page
             type: string
             hidden: true
+      - name: dates_text
+        label: What to say if there are no dates yet
+        type: string
+        description: e.g. "Flexible, before or after any Madagascar trip". Leave empty for "Dates to be confirmed". Ignored once you add a date above.
 
       - name: intro
         label: '"The idea" — intro text'

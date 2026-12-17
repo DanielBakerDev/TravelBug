@@ -53,7 +53,8 @@ the layout, the code, or `.pages.yml`.
   spots left to 0 shows "Fully booked" and turns "Request a spot" into "Join
   the waiting list". She can add a new trip or a new date; its page is named
   automatically (`trip-<trip file>-<ddmonyyyy>.html`) and it appears on Home,
-  Trips and in the contact form's dropdown on its own.
+  Trips and in the contact form's dropdown on its own. A bookable trip with no
+  dates gets one page, `trip-<trip file>.html`, until a date is added.
 - **Pages** — Home, Trips page, Past Journeys, About, Contact, and Footer &
   settings. Every heading, paragraph and photo on them.
 

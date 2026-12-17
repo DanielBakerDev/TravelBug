@@ -14,7 +14,7 @@ blurb: >-
   alongside turtles in the north, enjoy the delicious foods, & have a boogie on
   the beach. 
 level: Relaxing
-length: "4"
+length: 4 days
 route: "Nosy Be island "
 price_eur: 600
 price_gbp: 800
@@ -29,6 +29,7 @@ departures:
   - start: ""
     end: ""
     spots_left: 7
+dates_text: Flexible, before or after any Madagascar group trip
 intro: "Dates: can be flexible, pre or post any of Madagascar group trips."
 gallery:
   - image: /assets/img/nosy7.jpg
