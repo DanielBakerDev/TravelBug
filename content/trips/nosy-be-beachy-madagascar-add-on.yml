@@ -18,7 +18,7 @@ length: 4 days
 route: "Nosy Be island "
 price_eur: 800
 price_gbp: 600
-deposit: "350"
+deposit: 350 euros
 group_size: "15"
 card_image: /assets/img/nosy9-1.jpg
 card_image_alt: sunset
