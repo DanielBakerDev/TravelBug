@@ -55,10 +55,18 @@ journeys:
       - image: /assets/img/uga10.jpg
       - image: /assets/img/ugahugo5.jpg
       - image: /assets/img/ugahugo8.jpg
+      - image: /assets/img/ugahugo9.jpg
+      - image: /assets/img/uga14.jpg
+      - image: /assets/img/uga11.jpg
   - name: Rwanda
     photo: /assets/img/past-rwanda.jpg
     photo_alt: Two travellers walking above a green crater lake in the Rwandan hills
-    album: []
+    album:
+      - image: /assets/img/raw3.jpg
+      - image: /assets/img/raw7.jpg
+      - image: /assets/img/raw6.jpg
+      - image: /assets/img/raw9.jpg
+      - image: /assets/img/raw1.jpg
   - name: Burundi
     photo: /assets/img/past-burundi.jpg
     photo_alt: >-
