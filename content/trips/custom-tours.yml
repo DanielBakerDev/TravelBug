@@ -4,6 +4,11 @@ order: 8
 country: Choose your own adventure
 card_label: Choose your own adventure
 title: A wild destination in mind?
+title_highlight: Let us do the work, and you enjoy your trip of a lifetime!
+card_title: Choose your own adventure
+hero_kicker: >-
+  Custom tours for all: private groups, corporate holidays, adventurous families
+  + more!
 level: any
 length: any
 route: any
@@ -12,6 +17,7 @@ group_size: any
 card_image: /assets/img/antarctica-13-1.jpg
 hero_image: /assets/img/group-trip-3.jpg
 logo_badge: /assets/img/group-trip-19.jpg
+departures: []
 dates_text: We are flexible with the dates that suit you best.
 intro: >-
   Please send us an email at
@@ -20,6 +26,7 @@ intro: >-
 gallery:
   - image: /assets/img/group-trip-7.jpg
   - image: /assets/img/group-trip-14.jpg
+itinerary: []
 included:
   - Tour leader with you for the whole trip
   - Airport pick-up to the group hotel
@@ -39,3 +46,4 @@ not_included:
   - Lunches
   - "Your visa "
   - Optional single room supplement
+parts: []
