@@ -1,0 +1,41 @@
+name: Custom Tours
+kind: dates
+order: 8
+country: Choose your own adventure
+card_label: Choose your own adventure
+title: A wild destination in mind?
+level: any
+length: any
+route: any
+deposit: €500
+group_size: any
+card_image: /assets/img/antarctica-13-1.jpg
+hero_image: /assets/img/group-trip-3.jpg
+logo_badge: /assets/img/group-trip-19.jpg
+dates_text: We are flexible with the dates that suit you best.
+intro: >-
+  Please send us an email at
+  [exploretravelbugtours@gmail.com](mailto:exploretravelbugtours@gmail.com) for
+  more information.
+gallery:
+  - image: /assets/img/group-trip-7.jpg
+  - image: /assets/img/group-trip-14.jpg
+included:
+  - Tour leader with you for the whole trip
+  - Airport pick-up to the group hotel
+  - Local tour, national park & climbing guides
+  - Trip photographer
+  - Eco lodges & hotels, local-owned and locally run
+  - "All activities: canoeing, camping, hiking and the rest"
+  - Drivers, transport & fuel
+  - National park permits & entrance fees
+  - Internal flights
+  - All breakfasts & most dinners
+  - Tips & gratuities
+  - Packing list & support
+not_included:
+  - International flights
+  - Travel insurance (required)
+  - Lunches
+  - "Your visa "
+  - Optional single room supplement
