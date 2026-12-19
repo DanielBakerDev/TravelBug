@@ -12,10 +12,12 @@ hero_kicker: >-
 level: any
 length: any
 route: any
+price_eur: 2000
+price_gbp: 1750
 deposit: €500
 group_size: any
 card_image: /assets/img/antarctica-13-1.jpg
-hero_image: /assets/img/group-trip-3.jpg
+hero_image: /assets/img/group-trip-6-1.jpg
 logo_badge: /assets/img/group-trip-19.jpg
 departures: []
 dates_text: We are flexible with the dates that suit you best.
@@ -26,6 +28,10 @@ intro: >-
 gallery:
   - image: /assets/img/group-trip-7.jpg
   - image: /assets/img/group-trip-14.jpg
+  - image: /assets/img/group-trip-11-1.jpg
+  - image: /assets/img/grouptrip8.jpg
+  - image: /assets/img/group-trip-6-2.jpg
+  - image: /assets/img/gopr3873.jpg
 itinerary: []
 included:
   - Tour leader with you for the whole trip
