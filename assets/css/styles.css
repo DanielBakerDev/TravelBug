@@ -65,7 +65,7 @@
   --shadow-md: 0 4px 10px rgba(16,50,47,.07), 0 22px 48px rgba(16,50,47,.12);
 
   --ease: cubic-bezier(.22,.61,.36,1);
-  --header-h: 108px;
+  --header-h: 124px;
 }
 
 /* -------------------------------- base --------------------------------- */
@@ -327,12 +327,12 @@ img { max-width: 100%; height: auto; display: block; }
    is deeper than a text wordmark would need. Shrinking on scroll buys some of
    that back without dropping under the legible size. */
 .brand-logo {
-  height: 76px; width: auto; flex: none;
+  height: 92px; width: auto; flex: none;
   transition: height .3s var(--ease);
 }
 .site-header.is-stuck .brand-logo { height: 58px; }
 @media (max-width: 620px) {
-  .brand-logo { height: 60px; }
+  .brand-logo { height: 70px; }
   .site-header.is-stuck .brand-logo { height: 50px; }
 }
 

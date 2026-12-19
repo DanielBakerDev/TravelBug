@@ -310,7 +310,7 @@ Three files are cut from it, all in `assets/img/`.
 
 | File | Where it goes | Rendered at |
 |---|---|---|
-| `logo-lockup.png` | Header and footer | 76px tall in the header, 58px once stuck, 205px wide in the footer |
+| `logo-lockup.png` | Header and footer | 92px tall in the header (70px on phones), 58px once stuck, 205px wide in the footer |
 | `apple-touch-icon.png` | iOS home screen | 180px |
 | `favicon.png` | Browser tab | 16—32px |
 
@@ -320,7 +320,7 @@ like it, and it is gone.
 
 **That is what sets the header height.** The lockup is about 1.7:1, so the word
 TOURS stops being readable below about 70px tall. The header carries it at
-76px, which makes the bar 108px deep — much deeper than a text wordmark would
+92px, which makes the bar 124px deep — much deeper than a text wordmark would
 need. `--header-h` exists for exactly this reason: the hero's top padding and
 two sticky offsets are all calculated from it, so **changing the logo height
 means changing that token, not the padding**. Scrolling shrinks it to 58px,
